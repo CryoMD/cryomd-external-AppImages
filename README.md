@@ -15,6 +15,7 @@ This project distributes one AppImage per tool. The provided executables include
 * **Xmipp Reconstruct Fourier** — routines for Fourier-based reconstruction in structural analysis.
 * **Xmipp Image Convert** — tools for converting and manipulating scientific image formats.
 * **SMOG 2** — tools for generating structure-based models for molecular simulation.
+* **OpenSMOG** — converts SMOG 2 model files to serialized OpenMM systems.
 * **ELNEMO** — utilities for analyzing elastic network models.
 * **GENESIS** — simulation engine for molecular dynamics tasks.
 * **GENESIS atdyn (single CPU)** — MDSpace GENESIS built from source with MPI disabled.

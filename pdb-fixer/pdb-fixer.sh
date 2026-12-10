@@ -16,7 +16,7 @@ mkdir -p \
   "$APPDIR/usr/share/icons/hicolor/256x256/apps"
 
 dnf install -y \
-  "https://github.com/MDSPACE-toolkit/mdspace-external-rpms/releases/download/continuous/pdb-fixer-1.0.0-1.el9.${ARCH}.rpm"
+  "https://github.com/CryoMD/cryomd-external-rpms/releases/download/continuous/pdb-fixer-1.0.0-1.el9.${ARCH}.rpm"
 
 dnf install -y \
   ImageMagick \

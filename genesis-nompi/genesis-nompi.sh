@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-RPM_URL="https://github.com/MDSPACE-toolkit/mdspace-external-rpms/releases/download/continuous/genesis-nompi-2.1.6.3-0.el9.${ARCH}.rpm"
+RPM_URL="https://github.com/CryoMD/cryomd-external-rpms/releases/download/continuous/genesis-nompi-2.1.6.3-0.el9.${ARCH}.rpm"
 APPDIR="genesis-nompi.AppDir"
 APPNAME="genesis-nompi"
 BINARY_NAME="atdyn"

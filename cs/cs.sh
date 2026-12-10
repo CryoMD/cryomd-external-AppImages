@@ -11,7 +11,7 @@ rm -rf "$APPDIR"
 mkdir -p "$APPDIR"/{usr/bin,usr/libexec,usr/share/applications,usr/share/icons/hicolor/256x256/apps}
 
 dnf install -y \
-  "https://github.com/MDSPACE-toolkit/mdspace-external-rpms/releases/download/continuous/cryosparc-cs-reader-1.0.0-1.el9.${ARCH}.rpm"
+  "https://github.com/CryoMD/cryomd-external-rpms/releases/download/continuous/cryosparc-cs-reader-1.0.0-1.el9.${ARCH}.rpm"
 
 dnf install -y ImageMagick fuse
 

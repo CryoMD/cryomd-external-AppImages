@@ -8,7 +8,7 @@ rm -rf squashfs-root *.appdir *.AppImage
 # ---- PREP ----------------------------------------------------------
 
 dnf install -y \
-  "https://github.com/MDSPACE-toolkit/mdspace-external-rpms/releases/download/continuous/rtb2-1.0.0-1.el9.${ARCH}.rpm"
+  "https://github.com/CryoMD/cryomd-external-rpms/releases/download/continuous/rtb2-1.0.0-1.el9.${ARCH}.rpm"
 
 dnf -y install ImageMagick patchelf gcc flexiblas flexiblas-netlib
 
